@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>14 em 1 Pronto a Vestir – Salete</title>
+<meta name="claude:search" content="Site-montra de uma loja de roupa de homem e senhora em Valongo. Mostra as novidades em cartões com fotografia, filtros Homem e Senhora e um botão para reservar cada peça por WhatsApp. Tem o horário de Natal, como reservar e a morada. Estilo alegre em coral e creme, como uma loja de bairro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#fff6ee,#22141b);
+ --card:light-dark(#ffffff,#2f1c25);
+ --ink:light-dark(#3b1f2b,#fbe9e2);
+ --soft:light-dark(#7a5562,#d7b9bf);
+ --coral:#f2665e;--coral-d:#d94c44;
+ --rose:light-dark(#ffe0d8,#3d2430);
+ --line:light-dark(#f1d6cc,#4a2e3a);
+ --wa:#1f9d55;
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,46px);font-weight:700}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:700 16px Nunito,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:focus-visible,.chip:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wa{background:var(--wa);color:#fff}.wa:hover{background:#178446}
+.light{background:#fff6ee;color:#3b1f2b}.light:hover{background:#fff}
+
+/* topo */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.logo svg{width:46px;height:46px}
+.logo b{display:block;font:700 24px/1 Fredoka,sans-serif}
+.logo small{display:block;font-size:13px;font-weight:700;color:var(--coral-d)}
+nav{display:flex;gap:22px;margin-left:auto}
+nav a{text-decoration:none;font-weight:700;color:var(--soft)}nav a:hover{color:var(--ink)}
+header .btn{min-height:44px;padding:0 18px}
+@media(max-width:860px){nav{display:none}header .btn{margin-left:auto}}
+@media(max-width:420px){header .btn span{display:none}header .btn{padding:0 12px}}
+
+/* destaque */
+.hero{background:var(--coral);color:#fff6ee;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;padding-block:56px 64px}
+.hero h1{font-size:clamp(38px,6vw,60px);font-weight:700}
+.hero p{font-size:19px;max-width:30em;margin:18px 0 28px}
+.price{display:inline-block;background:#fff6ee;color:var(--coral-d);font:700 22px Fredoka,sans-serif;padding:6px 16px;border-radius:14px;transform:rotate(-2deg);margin-bottom:20px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.ghost{background:transparent;color:#fff6ee;box-shadow:inset 0 0 0 2px #fff6ee}.ghost:hover{background:#ffffff22}
+.collage{position:relative;height:clamp(340px,42vw,500px)}
+.collage figure{position:absolute;margin:0;background:#fff;padding:10px 10px 34px;border-radius:6px;box-shadow:0 18px 40px #6b1d1a55;width:46%}
+.collage figure img{aspect-ratio:3/4;object-fit:cover;width:100%;border-radius:3px}
+.collage figcaption{position:absolute;bottom:8px;left:0;right:0;text-align:center;font:600 15px Fredoka,sans-serif;color:#3b1f2b}
+.collage figure:nth-child(1){left:0;top:8%;transform:rotate(-7deg)}
+.collage figure:nth-child(2){left:27%;top:0;transform:rotate(3deg);z-index:2}
+.collage figure:nth-child(3){right:0;top:14%;transform:rotate(9deg)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-block:40px 48px}.collage{height:78vw;max-height:420px}}
+
+/* secções */
+section{padding:72px 0}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
+.head p{margin:10px 0 0;color:var(--soft);max-width:36em}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:44px;padding:0 20px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 16px Nunito,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.card{background:var(--card);border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.card .ph{position:relative}
+.card img{aspect-ratio:3/4;object-fit:cover;width:100%;background:var(--rose)}
+.tag{position:absolute;top:12px;left:12px;background:#fff6ee;color:#3b1f2b;font-size:13px;font-weight:800;padding:4px 12px;border-radius:999px}
+.card .in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:20px;font-weight:600}
+.card .c{color:var(--soft);font-size:15px;margin:0 0 10px}
+.card .btn{margin-top:auto;justify-content:center;min-height:46px}
+.note{margin-top:20px;font-size:14px;color:var(--soft)}
+
+.how{background:var(--rose)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.step{background:var(--card);border-radius:20px;padding:26px}
+.step svg{width:48px;height:48px;color:var(--coral)}
+.step h3{font-size:22px;font-weight:600;margin:14px 0 6px}
+.step p{margin:0;color:var(--soft)}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+
+.xmas .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:start}
+.days{list-style:none;margin:0;padding:0;border-top:2px solid var(--line)}
+.days li{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px 4px;border-bottom:2px solid var(--line)}
+.days b{font-family:Fredoka,sans-serif;font-weight:600;font-size:19px}
+.days span{font-weight:700}
+.days .off span{color:var(--coral-d)}
+.days .past{opacity:.4}
+.days .next{background:var(--rose);border-radius:12px;border-bottom-color:transparent}
+.days .next b::after{content:" · próximo";color:var(--coral-d);font-size:15px}
+@media(max-width:760px){.xmas .wrap{grid-template-columns:1fr}}
+
+.visit{background:#3b1f2b;color:#fff6ee}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.visit h2{color:#fff6ee}
+.info{display:grid;gap:18px;margin:26px 0 30px}
+.info div{display:flex;gap:14px;align-items:start}
+.info svg{width:26px;height:26px;color:var(--coral);flex:none;margin-top:2px}
+.info b{display:block;font-family:Fredoka,sans-serif;font-weight:600;font-size:20px}
+.info a{color:#ffc9c0}
+.map{display:block;aspect-ratio:4/3;border-radius:24px;background:#f2665e;position:relative;overflow:hidden;text-decoration:none;color:#3b1f2b}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map span{position:absolute;left:18px;bottom:18px;background:#fff6ee;padding:10px 16px;border-radius:999px;font-weight:800}
+@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}}
+
+footer{background:#2a161f;color:#d7b9bf;font-size:14px;padding:26px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="mark" viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="#f2665e"/><path d="M42 30c0-2.4-1.9-4.4-4.4-4.4S33.2 27.6 33.2 30" fill="none" stroke="#fff4ea" stroke-width="3.6" stroke-linecap="round"/><path d="M42 30v3.4L17 52.5c-2.2 1.7-1 5 1.8 5h46.4c2.8 0 4-3.3 1.8-5L42 33.4" fill="none" stroke="#fff4ea" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M42 50.6c-3.6-2.6-6-4.7-6-7.1 0-1.7 1.3-3 3-3 1.3 0 2.4.7 3 1.8.6-1.1 1.7-1.8 3-1.8 1.7 0 3 1.3 3 3 0 2.4-2.4 4.5-6 7.1z" fill="#ffc9c0"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></symbol>
+</svg>
+
+<header>
+ <div class="wrap">
+  <a class="logo" href="#topo" aria-label="14 em 1 Salete, início"><svg><use href="#mark"/></svg><span><b>14 em 1</b><small>Salete · pronto a vestir</small></span></a>
+  <nav><a href="#novidades">Novidades</a><a href="#reservar">Como reservar</a><a href="#natal">Horário de Natal</a><a href="#visitar">Visitar</a></nav>
+  <a class="btn wa" id="waTop" href="https://wa.me/351917440705"><svg><use href="#wa"/></svg><span>WhatsApp</span></a>
+ </div>
+</header>
+
+<main id="topo">
+ <div class="hero">
+  <div class="wrap">
+   <div>
+    <div class="price">Desde 3,5€</div>
+    <h1>Roupa de homem e senhora, perto de si em Valongo</h1>
+    <p>Malhas, camisolas de gola alta e peças quentes para o inverno. Gostou de alguma? Reserve por mensagem e levante na loja.</p>
+    <div class="cta">
+     <a class="btn light" href="#novidades">Ver novidades</a>
+     <a class="btn ghost" href="#visitar">Onde estamos</a>
+    </div>
+   </div>
+   <div class="collage" aria-hidden="true">
+    <figure><img src="fotos/p4.jpg" alt=""><figcaption>Gola alta</figcaption></figure>
+    <figure><img src="fotos/p1.jpg" alt=""><figcaption>Malha de homem</figcaption></figure>
+    <figure><img src="fotos/p6.jpg" alt=""><figcaption>Senhora</figcaption></figure>
+   </div>
+  </div>
+ </div>
+
+ <section id="novidades">
+  <div class="wrap">
+   <div class="head">
+    <div><h2>Novidades na loja</h2><p>Escolha a peça e carregue em Reservar: abre o WhatsApp com a mensagem já escrita, só falta dizer o tamanho.</p></div>
+    <div class="chips" role="group" aria-label="Filtrar peças">
+     <button class="chip" data-f="todos" aria-pressed="true">Todos</button>
+     <button class="chip" data-f="Homem" aria-pressed="false">Homem</button>
+     <button class="chip" data-f="Senhora" aria-pressed="false">Senhora</button>
+    </div>
+   </div>
+   <div class="grid" id="grid"></div>
+   <p class="note">Fotos da página da loja no Facebook. Há várias cores e tamanhos; peça o preço e a disponibilidade por mensagem.</p>
+  </div>
+ </section>
+
+ <section id="reservar" class="how">
+  <div class="wrap">
+   <div class="head"><div><h2>Como reservar</h2><p>Sem pagamentos online nem registos.</p></div></div>
+   <div class="steps">
+    <div class="step"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 14c0-3 2-5 4.5-5S33 11 33 14"/><path d="M24 14v3L6 32c-2 1.6-1 4.5 1.6 4.5h32.8c2.6 0 3.6-2.9 1.6-4.5L24 17"/></svg><h3>Escolha a peça</h3><p>Veja as novidades aqui ou na nossa página do Facebook.</p></div>
+    <div class="step"><svg viewBox="0 0 24 24"><use href="#wa"/></svg><h3>Mande mensagem</h3><p>Diga a peça, a cor e o tamanho. Guardamos para si.</p></div>
+    <div class="step"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 18h28l-2 22H12z"/><path d="M17 18v-3a7 7 0 0 1 14 0v3"/><path d="M24 34c-3-2-5-3.6-5-5.6a2.5 2.5 0 0 1 5-1 2.5 2.5 0 0 1 5 1c0 2-2 3.6-5 5.6z" fill="currentColor"/></svg><h3>Levante na loja</h3><p>Experimente à vontade e pague na Rua da Presa, 70.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="natal" class="xmas">
+  <div class="wrap">
+   <div><h2>Horário de Natal</h2><p style="color:var(--soft)">Abrimos em dias especiais para as suas compras de Natal. Boas compras!</p></div>
+   <ul class="days" id="days"></ul>
+  </div>
+ </section>
+
+ <section id="visitar" class="visit">
+  <div class="wrap">
+   <div>
+    <h2>Venha visitar-nos</h2>
+    <div class="info">
+     <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Rua da Presa, 70</b>Valongo, Portugal</span></div>
+     <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span><b>917 440 705</b><a href="tel:+351917440705">Ligar</a> · também no WhatsApp</span></div>
+     <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.8.2-1.5 1.5-1.5H17V2h-2.6C11.6 2 11 4 11 6v2H9v3h2v11h3V11h2.5l.5-3z"/></svg><span><b>Facebook</b><a href="https://www.facebook.com/p/14-em-1-Pronto-a-Vestir-Salete-61555823055649/">14 em 1 Pronto a Vestir – Salete</a></span></div>
+    </div>
+    <a class="btn wa" id="waVisit" href="https://wa.me/351917440705"><svg><use href="#wa"/></svg>Falar connosco no WhatsApp</a>
+   </div>
+   <a class="map" href="https://www.google.com/maps/search/?api=1&query=Rua+da+Presa+70+Valongo" aria-label="Abrir a morada no Google Maps">
+    <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+     <rect width="400" height="300" fill="#ffe0d8"/>
+     <g stroke="#fff6ee" stroke-width="18" fill="none" stroke-linecap="round"><path d="M-20 210 C80 190 150 120 260 130 S380 90 430 60"/><path d="M120 -10 L170 320"/><path d="M-10 70 L420 110"/></g>
+     <g stroke="#f7c4b9" stroke-width="6" fill="none"><path d="M260 -10 L300 320"/><path d="M-10 260 L420 280"/></g>
+     <circle cx="200" cy="140" r="34" fill="#f2665e" opacity=".25"/>
+     <path d="M200 160s22-19 22-37a22 22 0 0 0-44 0c0 18 22 37 22 37z" fill="#f2665e"/><circle cx="200" cy="123" r="8" fill="#fff6ee"/>
+    </svg>
+    <span>Abrir no mapa</span>
+   </a>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap"><span>14 em 1 Pronto a Vestir – Salete · Rua da Presa, 70, Valongo</span><span>Tel. 917 440 705</span></div>
+</footer>
+
+<script>
+{
+ const tel = '351917440705';
+ const wa = t => 'https://wa.me/' + tel + '?text=' + encodeURIComponent(t);
+
+ const pecas = [
+  {f:'p1.jpg', n:'Camisola de malha bordô', c:'Gola redonda, malha fina', g:'Homem'},
+  {f:'p2.jpg', n:'Camisola cinzenta com riscas', c:'Malha canelada, riscas nas mangas', g:'Homem'},
+  {f:'p3.jpg', n:'Gola alta castanha', c:'Malha macia, gola alta', g:'Homem'},
+  {f:'p4.jpg', n:'Gola alta verde-petróleo', c:'Malha macia, gola alta', g:'Homem'},
+  {f:'p5.jpg', n:'Camisola de malha azul', c:'Gola redonda, azul acinzentado', g:'Homem'},
+  {f:'p6.jpg', n:'Gola alta roxa', c:'Justa e quentinha', g:'Senhora'},
+  {f:'p7.jpg', n:'Camisola bordô gola redonda', c:'Malha fina, corte comprido', g:'Senhora'},
+  {f:'p8.jpg', n:'Polar cinzento com fecho', c:'Gola subida com fecho', g:'Senhora'}
+ ];
+
+ const grid = document.getElementById('grid');
+ const draw = filtro => {
+  grid.innerHTML = pecas.filter(p => filtro === 'todos' || p.g === filtro).map(p => `
+   <article class="card">
+    <div class="ph"><img src="fotos/${p.f}" alt="${p.n}" loading="lazy"><span class="tag">${p.g}</span></div>
+    <div class="in">
+     <h3>${p.n}</h3>
+     <p class="c">${p.c}</p>
+     <a class="btn wa" href="${wa('Olá! Gostava de reservar: ' + p.n + ' (' + p.g.toLowerCase() + '). Tamanho: ')}"><svg><use href="#wa"/></svg>Reservar</a>
+    </div>
+   </article>`).join('');
+ };
+ draw('todos');
+ document.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b));
+  draw(b.dataset.f);
+ }));
+
+ const ola = wa('Olá! Vi o vosso site e tenho uma pergunta: ');
+ document.getElementById('waTop').href = ola;
+ document.getElementById('waVisit').href = ola;
+
+ // Horário de Natal (do cartaz da loja). [início, fim, dia, horas, fechado]
+ const dias = [
+  ['2026-11-22','2026-11-22','22 de novembro, domingo','14h30 às 18h'],
+  ['2026-11-29','2026-11-29','29 de novembro, domingo','14h30 às 18h'],
+  ['2026-12-01','2026-12-01','1 de dezembro, segunda-feira','14h30 às 18h'],
+  ['2026-12-06','2026-12-06','6 de dezembro, domingo','14h30 às 18h'],
+  ['2026-12-08','2026-12-08','8 de dezembro, feriado','14h30 às 18h'],
+  ['2026-12-13','2026-12-13','13 de dezembro, domingo','14h30 às 18h'],
+  ['2026-12-20','2026-12-20','20 de dezembro, domingo','14h30 às 18h'],
+  ['2026-12-24','2026-12-24','24 de dezembro, quarta-feira','Até às 16h'],
+  ['2026-12-25','2026-12-27','25, 26 e 27 de dezembro','Fechado',1],
+  ['2026-12-31','2026-12-31','31 de dezembro, quarta-feira','Até às 16h'],
+  ['2027-01-01','2027-01-03','1, 2 e 3 de janeiro','Fechado',1]
+ ];
+ const d = new Date();
+ const hoje = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+ if (hoje > '2027-01-03') {
+  document.getElementById('natal').hidden = true;
+  document.querySelector('nav a[href="#natal"]').hidden = true;
+ }
+ let marcado = false;
+ document.getElementById('days').innerHTML = dias.map(([a, b, dia, h, off]) => {
+  let cls = off ? 'off' : '';
+  if (b < hoje) cls += ' past';
+  else if (!marcado) { cls += ' next'; marcado = true; }
+  return `<li class="${cls}"><b>${dia}</b><span>${h}</span></li>`;
+ }).join('');
+}
+</script>
+</body>
+</html>
